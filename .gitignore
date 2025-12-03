@@ -31,8 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files
-.env*
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -45,7 +43,6 @@ yarn-error.log*
 next-env.d.ts
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -65,3 +62,4 @@ logs/
 temp-repo/
 generate-commits.ps1
 create-commits.ps1
+config.bat
